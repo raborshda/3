@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title> H2CKED BY ALQ7TANI & ALSBAI3Y </title>
+<style>
+  body { margin: 0;
+    padding: 0;
+    background: url('https://cdn.discordapp.com/attachments/1387047319115141267/1401988546562097343/ChatGPT_Image_Aug_4_2025_09_01_36_PM.png?ex=68924715&is=6890f595&hm=7e8a57dd060ef6d42fd80735c2d1927ca9d001966edca7204d28a4e52161e2de&') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Courier New', Courier, monospace;
+    color: #a56e07;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;}
+  .image-container img {width: 750px;
+    height: auto;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;}
+  .info {margin-top: 20px;
+   font-size: 1.2em;
+    color: #0c599c;
+    text-shadow: 0 0 8px #ffffff, 0 0 15px #ffffff, 0 0 25px #ffffff;
+    letter-spacing: 4.5px;
+    white-space: pre-wrap; }
+  .text { margin-top: 20px;
+    font-size: 1.2em;
+    color: #ffffff;
+    text-shadow: 0 0 8px #ffffff, 0 0 15px #ffffff, 0 0 25px #ffffff;
+    letter-spacing: 4.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    display: block;
+    position: relative;
+    width: 100%;
+    animation: slideLeft 10s linear infinite;}
+  @keyframes slideLeft {
+    0% {
+      left: 100%;
+    }
+    100% {
+      left: -100%;
+    }}
+</style>
+</head>
+<body>
+  <div class="image-container">
+    <img src="" alt="" />
+  </div>
+    <audio autoplay loop>
+        <source src="https://d.top4top.io/m_3503x13mt1.mp4" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+  <div class="info" id="ip-info"
+    <strong>IP: <span id="ip"></span></strong><br />
+    <span><strong>City:</strong> <span id="city"></span></span><br />
+    <span><strong>Region:</strong> <span id="region"></span></span><br />
+    <span><strong>Country:</strong> <span id="country"></span></span><br />
+    <span><strong>Location:</strong> <span id="loc"></span></span><br />
+    <span><strong>Organization:</strong> <span id="org"></span></span><br />
+    <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+  </div>
+  <div class="text">H2CKED BY ALQ7TANI & ALSBAI3Y</div>
+
+  <div class="text"> * See You Next Time * </div>
+  <script>
+    fetch('https://ipinfo.io/json')
+      .then((response) => response.json())
+      .then((data) => {
+        delete data.readme;
+        const infoDiv = document.getElementById('ip-info');
+        infoDiv.textContent = JSON.stringify(data, null, 2);
+      });
+  </script>
+</body>
+</html>
